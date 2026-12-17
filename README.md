@@ -1,3 +1,5 @@
+> Unofficial copy of [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) with beginner guides, labs, casts and evidence added. **See [`evidence/`](evidence/) and [`invoiceninja-setup/`](invoiceninja-setup/) .**
+
 <p align="center">
 <a href ="https://www.youtube.com/watch?v=CxGxXiotv0I" target="_blank" title="Invoice Ninja Overview Video"><img src="https://raw.githubusercontent.com/hillelcoren/invoice-ninja/master/public/images/round_logo.png" alt="Sublime's custom image"/></a>
 </p>
